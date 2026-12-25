@@ -1,1 +1,3 @@
-# harshita-code31.github.io
+# Harshita Gupta
+
+Product and growth portfolio: https://harshita-code31.github.io
